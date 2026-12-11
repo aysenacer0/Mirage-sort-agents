@@ -1,6 +1,6 @@
 # Mirage Sort — Automated LiveOps Level Report
 
-Toplam Üretilen & Doğrulanan Bölüm: **25**
+Toplam Üretilen & Doğrulanan Bölüm: **30**
 
 | Level | Tier | Obstacle | Min Moves | Sim FTWR | Soft-Lock |
 | :---: | :--- | :--- | :---: | :---: | :---: |
@@ -29,3 +29,8 @@ Toplam Üretilen & Doğrulanan Bölüm: **25**
 | Lv 43 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 24 | **23.0%** | 27.0% |
 | Lv 44 | SUPER HARD | 🔥 SUPER HARD • MULTI-OBSTACLE | 21 | **38.0%** | 28.0% |
 | Lv 45 | SPECIAL LEVEL | ✨ SPECIAL • 2× GOLD BONUS | 13 | **100.0%** | 0.0% |
+| Lv 46 | EASY | 🗝️ KEY CHAIN • EASY | 12 | **61.0%** | 12.0% |
+| Lv 47 | HARD | ⏳ COUNTDOWN • MEDIUM | 16 | **49.0%** | 0.0% |
+| Lv 48 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 20 | **67.0%** | 19.0% |
+| Lv 49 | SUPER HARD | 🔥 SUPER HARD • MULTI-OBSTACLE | 23 | **29.0%** | 25.0% |
+| Lv 50 | SPECIAL LEVEL | ✨ SPECIAL • 2× GOLD BONUS | 11 | **100.0%** | 0.0% |
