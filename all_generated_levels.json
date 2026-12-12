@@ -1956,5 +1956,326 @@
       "passed": true,
       "agentRevisions": 0
     }
+  },
+  {
+    "level": 51,
+    "tag": "\ud83d\udddd\ufe0f KEY CHAIN \u2022 EASY",
+    "diffTier": "EASY",
+    "rewardGold": 50,
+    "rewardHourglass": 1,
+    "mysteryDepth": 0,
+    "hintText": "Clear the Golden Key tube to shatter the matching chain!",
+    "countdowns": {},
+    "chainEdges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "colorLocks": {},
+    "swapPairs": [],
+    "stacks": [
+      [
+        "cyan",
+        "coral",
+        "amber",
+        "cyan"
+      ],
+      [
+        "coral",
+        "amber",
+        "emerald",
+        "cyan"
+      ],
+      [
+        "coral",
+        "emerald",
+        "coral",
+        "emerald"
+      ],
+      [
+        "emerald",
+        "amber",
+        "amber",
+        "cyan"
+      ],
+      [],
+      []
+    ],
+    "pmTelemetryBenchmark": {
+      "solverMinMoves": 14,
+      "targetFtwrRange": [
+        0.72,
+        0.98
+      ],
+      "simulated_ftwr": 0.77,
+      "avg_win_moves": 15.6,
+      "timer_fail_rate": 0.0,
+      "soft_lock_rate": 0.0,
+      "passed": true,
+      "agentRevisions": 0
+    }
+  },
+  {
+    "level": 52,
+    "tag": "\u23f3 COUNTDOWN \u2022 MEDIUM",
+    "diffTier": "HARD",
+    "rewardGold": 60,
+    "rewardHourglass": 1,
+    "mysteryDepth": 0,
+    "hintText": "Defuse both Countdown Tubes before they reach 0!",
+    "countdowns": {
+      "0": 12,
+      "2": 15
+    },
+    "chainEdges": [],
+    "colorLocks": {},
+    "swapPairs": [],
+    "stacks": [
+      [
+        "amber",
+        "coral",
+        "coral",
+        "violet"
+      ],
+      [
+        "cyan",
+        "emerald",
+        "amber",
+        "violet"
+      ],
+      [
+        "coral",
+        "cyan",
+        "emerald",
+        "amber"
+      ],
+      [
+        "emerald",
+        "amber",
+        "violet",
+        "violet"
+      ],
+      [
+        "emerald",
+        "coral",
+        "cyan",
+        "cyan"
+      ],
+      [],
+      []
+    ],
+    "pmTelemetryBenchmark": {
+      "solverMinMoves": 18,
+      "targetFtwrRange": [
+        0.48,
+        0.78
+      ],
+      "simulated_ftwr": 0.75,
+      "avg_win_moves": 15.2,
+      "timer_fail_rate": 0.09,
+      "soft_lock_rate": 0.16,
+      "passed": true,
+      "agentRevisions": 0
+    }
+  },
+  {
+    "level": 53,
+    "tag": "\ud83d\udd04 MIRAGE + \ud83d\udc8e LOCK \u2022 MEDIUM",
+    "diffTier": "HARD",
+    "rewardGold": 65,
+    "rewardHourglass": 1,
+    "mysteryDepth": 0,
+    "hintText": "CYAN \u21c4 CORAL swap every move; Gem Tube accepts only AMBER!",
+    "countdowns": {},
+    "chainEdges": [],
+    "colorLocks": {
+      "6": "amber"
+    },
+    "swapPairs": [
+      [
+        "cyan",
+        "coral"
+      ]
+    ],
+    "stacks": [
+      [
+        "cyan",
+        "amber",
+        "violet",
+        "violet"
+      ],
+      [
+        "coral",
+        "amber",
+        "emerald",
+        "coral"
+      ],
+      [
+        "cyan",
+        "emerald",
+        "emerald",
+        "emerald"
+      ],
+      [
+        "violet",
+        "coral",
+        "violet",
+        "amber"
+      ],
+      [
+        "coral",
+        "cyan",
+        "cyan",
+        "amber"
+      ],
+      [],
+      []
+    ],
+    "pmTelemetryBenchmark": {
+      "solverMinMoves": 16,
+      "targetFtwrRange": [
+        0.45,
+        0.75
+      ],
+      "simulated_ftwr": 0.61,
+      "avg_win_moves": 19.6,
+      "timer_fail_rate": 0.0,
+      "soft_lock_rate": 0.0,
+      "passed": true,
+      "agentRevisions": 0
+    }
+  },
+  {
+    "level": 54,
+    "tag": "\ud83d\udd25 SUPER HARD \u2022 MULTI-OBSTACLE",
+    "diffTier": "SUPER HARD",
+    "rewardGold": 90,
+    "rewardHourglass": 1,
+    "mysteryDepth": 1,
+    "hintText": "Pinch Point: Defuse \u23f3 timer, launch \ud83d\udddd\ufe0f key & master CYAN \u21c4 CORAL!",
+    "countdowns": {
+      "0": 16
+    },
+    "chainEdges": [
+      [
+        1,
+        2
+      ]
+    ],
+    "colorLocks": {},
+    "swapPairs": [
+      [
+        "cyan",
+        "coral"
+      ]
+    ],
+    "stacks": [
+      [
+        "amber",
+        "amber",
+        "cyan",
+        "coral"
+      ],
+      [
+        "violet",
+        "violet",
+        "emerald",
+        "emerald"
+      ],
+      [
+        "coral",
+        "cyan",
+        "cyan",
+        "emerald"
+      ],
+      [
+        "violet",
+        "orange",
+        "amber",
+        "amber"
+      ],
+      [
+        "orange",
+        "orange",
+        "emerald",
+        "coral"
+      ],
+      [
+        "violet",
+        "orange",
+        "coral",
+        "cyan"
+      ],
+      [],
+      []
+    ],
+    "pmTelemetryBenchmark": {
+      "solverMinMoves": 16,
+      "targetFtwrRange": [
+        0.2,
+        0.52
+      ],
+      "simulated_ftwr": 0.28,
+      "avg_win_moves": 17.2,
+      "timer_fail_rate": 0.02,
+      "soft_lock_rate": 0.7,
+      "passed": true,
+      "agentRevisions": 1
+    }
+  },
+  {
+    "level": 55,
+    "tag": "\u2728 SPECIAL \u2022 2\u00d7 GOLD BONUS",
+    "diffTier": "SPECIAL LEVEL",
+    "rewardGold": 100,
+    "rewardHourglass": 2,
+    "mysteryDepth": 0,
+    "hintText": "Bonus Relief Level! Clear all 4 tubes for +100 Gold!",
+    "countdowns": {},
+    "chainEdges": [],
+    "colorLocks": {},
+    "swapPairs": [],
+    "stacks": [
+      [
+        "coral",
+        "coral",
+        "cyan",
+        "amber"
+      ],
+      [
+        "amber",
+        "amber",
+        "amber",
+        "cyan"
+      ],
+      [
+        "emerald",
+        "coral",
+        "emerald",
+        "emerald"
+      ],
+      [
+        "emerald",
+        "coral",
+        "cyan",
+        "cyan"
+      ],
+      [],
+      []
+    ],
+    "pmTelemetryBenchmark": {
+      "solverMinMoves": 8,
+      "targetFtwrRange": [
+        0.78,
+        1.0
+      ],
+      "simulated_ftwr": 1.0,
+      "avg_win_moves": 9.9,
+      "timer_fail_rate": 0.0,
+      "soft_lock_rate": 0.0,
+      "passed": true,
+      "agentRevisions": 0
+    }
   }
 ]
