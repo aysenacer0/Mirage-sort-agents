@@ -1,14 +1,9 @@
 # Mirage Sort — Automated LiveOps Level Report
 
-Toplam Üretilen & Doğrulanan Bölüm: **120**
+Toplam Üretilen & Doğrulanan Bölüm: **125**
 
 | Level | Tier | Obstacle | Min Moves | Sim FTWR | Soft-Lock |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| Lv 111 | EASY | 🗝️ KEY CHAIN • EASY | 11 | **93.0%** | 7.0% |
-| Lv 112 | HARD | ⏳ COUNTDOWN • MEDIUM | 18 | **52.0%** | 0.0% |
-| Lv 113 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 21 | **55.0%** | 1.0% |
-| Lv 114 | SUPER HARD | 🔥 SUPER HARD • MULTI-OBSTACLE | 21 | **24.0%** | 16.0% |
-| Lv 115 | SPECIAL LEVEL | ✨ SPECIAL • 2× GOLD BONUS | 11 | **100.0%** | 0.0% |
 | Lv 116 | EASY | 🗝️ KEY CHAIN • EASY | 12 | **80.0%** | 20.0% |
 | Lv 117 | HARD | ⏳ COUNTDOWN • MEDIUM | 16 | **65.0%** | 8.0% |
 | Lv 118 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 16 | **48.0%** | 0.0% |
@@ -34,3 +29,8 @@ Toplam Üretilen & Doğrulanan Bölüm: **120**
 | Lv 138 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 19 | **67.0%** | 0.0% |
 | Lv 139 | SUPER HARD | 🔥 SUPER HARD • MULTI-OBSTACLE | 22 | **42.0%** | 45.0% |
 | Lv 140 | SPECIAL LEVEL | ✨ SPECIAL • 2× GOLD BONUS | 14 | **100.0%** | 0.0% |
+| Lv 141 | EASY | 🗝️ KEY CHAIN • EASY | 12 | **90.0%** | 10.0% |
+| Lv 142 | HARD | ⏳ COUNTDOWN • MEDIUM | 18 | **74.0%** | 0.0% |
+| Lv 143 | HARD | 🔄 MIRAGE + 💎 LOCK • MEDIUM | 23 | **70.0%** | 27.0% |
+| Lv 144 | SUPER HARD | 🔥 SUPER HARD • MULTI-OBSTACLE | 21 | **22.0%** | 45.0% |
+| Lv 145 | SPECIAL LEVEL | ✨ SPECIAL • 2× GOLD BONUS | 11 | **100.0%** | 0.0% |
